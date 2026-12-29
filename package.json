@@ -17,6 +17,8 @@
     "install:all": "npm install",
     "start": "npm run start --workspace=@visavoyage/backend",
     "test": "npm run test --workspace=@visavoyage/backend",
+    "test:unit": "npm run test:unit --workspace=@visavoyage/backend",
+    "test:integration": "npm run test:integration --workspace=@visavoyage/backend",
     "db:push": "supabase db push",
     "db:reset": "supabase db reset"
   },

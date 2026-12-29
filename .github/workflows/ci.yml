@@ -31,8 +31,11 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Run backend tests
-        run: npm test
+      - name: Run backend unit tests (no external API key required)
+        run: npm run test:unit
+
+      - name: Document Gemini integration test requirement
+        run: echo "Gemini-backed chat integration checks are available with 'npm run test:integration' and require GEMINI_API_KEY. The full 'npm test' command runs both unit and integration tests."
 
       - name: Build backend and frontend
         run: npm run build:all
